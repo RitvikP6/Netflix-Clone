@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone (Frontend Only)</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Link to external CSS -->
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <h1><img src="logo.png" alt="Netflix Logo" width="100">
+</h1>
+        <div class="buttons">
+            <button class="lang-btn">🌍 English</button>
+            <a href="signin.html">
+                <button class="sign-in-btn">Sign In</button>
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <h1>Unlimited movies, TV shows and more</h1>
+        <p>Starts at ₹149. Cancel at any time.</p>
+        <p>Ready to watch? Enter your email to create or restart your membership.</p>
+        <div class="email-form">
+            <input type="email" placeholder="Email address">
+            <button class="get-started", onclick="showAlert()">Get Started →</button>
+            
+            <script>
+                function showAlert() {
+                    alert("✅ Thank you for contacting Netflix! 📞 Our executive will connect with you shortly. 🎬");
+                }
+            </script>
+        </div>
+    </div>
+
+    <!-- Trending Section -->
+<section class="trending">
+    <h2>🔥📺Trending Now</h2>
+    <div class="trending-container">
+        <div class="movie">
+            <a href="https://www.netflix.com/in/title/81040344" target="_blank">
+                <img src="image1.jpg" alt="Squid Game">
+            </a>
+            <span class="rank">1</span>
+        </div>
+        <div class="movie">
+            <a href="https://www.netflix.com/in/title/82006666" target="_blank">
+                <img src="image2.jpg" alt="Pushpa 2">
+            </a>
+            <span class="rank">2</span>
+        </div>
+        <div class="movie">
+            <a href="https://www.netflix.com/in/title/81436990" target="_blank">
+                <img src="image3.jpg" alt="Animal">
+            </a>
+            <span class="rank">3</span>
+        </div>
+        <div class="movie">
+            <a href="https://www.netflix.com/in/title/80013775" target="_blank">
+                <img src="image4.jpg" alt="Annabelle">
+            </a>
+            <span class="rank">4</span>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Plans Section -->
+<h2>📋✨ A Plan to Suit Your Needs</h2>
+<div class="plan-container">
+    <div class="plan-card">
+        <a href="https://help.netflix.com/en/node/24926" target="_blank" style="text-decoration: none; color: inherit;">
+            <h2>📱 Mobile</h2>
+            <p>🔹 480p</p>
+            <p>✔ Fair video quality</p>
+            <p>✔ For your phone or tablet</p>
+            <p class="plan-price">💰 ₹149 /mo</p>
+        </a>
+    </div>
+
+    <div class="plan-card" style="position: relative;">
+        <a href="https://help.netflix.com/en/node/24926" target="_blank" style="text-decoration: none; color: inherit;">
+            <span class="most-popular">🔥 Most Popular</span>
+            <h2>💻 Basic</h2>
+            <p>🔹 720p</p>
+            <p>✔ Good video quality</p>
+            <p>✔ For your phone, tablet, laptop, and TV</p>
+            <p class="plan-price">💰 ₹199 /mo</p>
+        </a>
+    </div>
+
+    <div class="plan-card">
+        <a href="https://help.netflix.com/en/node/24926" target="_blank" style="text-decoration: none; color: inherit;">
+            <h2>📺 Standard</h2>
+            <p>🔹 1080p</p>
+            <p>✔ Great video quality</p>
+            <p>✔ For your phone, tablet, laptop, and TV</p>
+            <p class="plan-price">💰 ₹499 /mo</p>
+        </a>
+    </div>
+
+    <div class="plan-card">
+        <a href="https://help.netflix.com/en/node/24926" target="_blank" style="text-decoration: none; color: inherit;">
+            <h2>🎥 Premium</h2>
+            <p>🔹 4K + HDR</p>
+            <p>✔ Best video quality</p>
+            <p>✔ Immersive sound (spatial audio)</p>
+            <p>✔ For your phone, tablet, laptop, and TV</p>
+            <p class="plan-price">💰 ₹649 /mo</p>
+        </a>
+    </div>
+</div>
+
+
+
+    <!-- More Reasons -->
+    <!-- More Reasons to Join -->
+    <section class="reasons">
+        <h2>🎯 More reasons to join</h2>
+        <div class="reasons-container">
+            <div class="reason-card">
+                <h3>📺 Enjoy on your TV</h3>
+                <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+                <span class="icon">🖥️</span>
+            </div>
+            <div class="reason-card">
+                <h3>⬇ Download your shows to watch offline</h3>
+                <p>Save your favourites easily and always have something to watch.</p>
+                <span class="icon">📥</span>
+            </div>
+            <div class="reason-card">
+                <h3>📱 Watch everywhere</h3>
+                <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+                <span class="icon">🎥</span>
+            </div>
+            <div class="reason-card">
+                <h3>👦 Create profiles for kids</h3>
+                <p>Send kids on adventures with their favourite characters in a space made just for them — free with your
+                    membership.</p>
+                <span class="icon">🎭</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>Questions? Call +91 7995772407</p>
+    <p>
+        <a href="https://help.netflix.com/en/node/412" target="_blank">FAQ</a> |
+        <a href="https://www.netflix.com/in/browse/genre/839338" target="_blank">Only on Netfix</a> |
+        <a href="https://help.netflix.com/legal/privacy" target="_blank">Privacy</a> |
+        <a href="https://fast.com/" target="_blank">Speed Test</a>
+    </p>
+        <p>© 2025 Ritvik Pathangey. All rights reserved. Unauthorized reproduction, distribution, or modification of this
+            content is strictly prohibited. 🚀</p>
+    </div>
+
+</body>
+
+</html>

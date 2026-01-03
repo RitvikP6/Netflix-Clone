@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Successful</title>
+    <style>
+       body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('background.jpg') no-repeat center center fixed;
+    background-size: cover; /* This ensures the image covers the entire screen without distortion */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+}
+
+
+        .message-box {
+    background: rgba(0, 0, 0, 0.6); /* Dark translucent background */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        .netflix-logo {
+    position: absolute;
+    top: 20px; /* Adjust vertical position */
+    left: 20px; /* Adjust horizontal position */
+    width: 120px; /* Adjust size */
+    height: auto; /* Maintain aspect ratio */
+}
+    </style>
+</head>
+
+<body>
+    <img src="logo.png" alt="Netflix Logo" class="netflix-logo">
+
+    <div class="message-box">
+        <h2>Login Successful! 🎉</h2>
+        <p>You can now close this page. Thank you!</p>
+    </div>
+</body>
+<script>
+    if (sessionStorage.getItem("loggedIn") !== "true") {
+        window.location.href = "index.html"; // Redirect if not logged in
+    }
+
+    window.addEventListener("beforeunload", function () {
+        sessionStorage.removeItem("loggedIn"); // Clear session on close
+    });
+</script>
+
+
+</html>
